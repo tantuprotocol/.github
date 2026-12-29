@@ -1,16 +1,14 @@
 # Tantu
 
-Tantu defines which facts agents exchange at a handoff and what a host must verify before applying a file update.
+What can the next agent decide from the facts it already has?
 
-A ticket identifies the exact change a producer prepared. The receiver checks the proposal against current permissions, dependencies and any recorded outcome. The host that controls the files retains authority over the write.
+Tantu defines when a receiver needs another observation, what a host must retain for later decisions and when a verified answer can be used again. A local read can finish without sending a message. A file change still needs independent approval.
 
-[Documentation](https://tantuprotocol.org/) · [Quickstart](https://tantuprotocol.org/quickstart/) · [Specification](https://github.com/tantuprotocol/specification) · [Try a handoff](https://tantuprotocol.org/examples/)
+[Documentation](https://tantuprotocol.org/docs/2026-12-29/) · [White paper](https://tantuprotocol.org/whitepaper.pdf) · [Specification](https://github.com/tantuprotocol/specification) · [Agent index](https://tantuprotocol.org/llms.txt)
 
 ## Protocol versions
 
-- [2026-12-29 · Finite decisions](https://github.com/tantuprotocol/specification/blob/main/finite.md) defines the observations a receiver needs to distinguish outcomes.
-- [2026-12-28 · File updates](https://github.com/tantuprotocol/specification/blob/main/specification.md) covers creation and replacement within one work scope.
+- [2026-12-29 · Finite decisions and local execution](https://github.com/tantuprotocol/specification/blob/main/finite.md#local-execution) defines direct evaluation, verified reuse and sharing within a live batch.
+- [2026-12-28 · File updates](https://github.com/tantuprotocol/specification/blob/main/specification.md) binds one proposal to its reviewed bytes and checks.
 
-[White paper](https://tantuprotocol.org/whitepaper/) · [Version history](https://tantuprotocol.org/evolution/) · [Agent index](https://tantuprotocol.org/llms.txt)
-
-Implementing a reader? Start with the [worked example](https://tantuprotocol.org/specification/#section-10) and compare your results with the [decision examples](https://github.com/tantuprotocol/specification/blob/main/examples.md). If two readers disagree, [report a minimal synthetic example](https://github.com/tantuprotocol/specification/issues).
+[Run the examples](https://github.com/tantuprotocol/specification/blob/main/execution_checks.py) or [report a difference](https://github.com/tantuprotocol/specification/issues) with a minimal synthetic case.
