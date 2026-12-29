@@ -1,8 +1,8 @@
 # Tantu
 
-What can the next agent decide from the facts it already has?
+Tantu is a protocol for preserving consistent action across agents with different knowledge.
 
-Tantu defines when a receiver needs another observation, what a host must retain for later decisions and when a verified answer can be used again. A local read can finish without sending a message. A file change still needs independent approval.
+An agent needs only the facts that can change its next action. The system must also preserve distinctions that could change a later action.
 
 [Documentation](https://tantuprotocol.org/docs/2026-12-29/) · [White paper](https://tantuprotocol.org/whitepaper.pdf) · [Specification](https://github.com/tantuprotocol/specification) · [Agent index](https://tantuprotocol.org/llms.txt)
 
