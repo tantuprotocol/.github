@@ -19,3 +19,11 @@ Given this view, return the outcome shared by every remaining possibility. If th
 - [2026-12-28 · File updates](https://github.com/tantuprotocol/specification/blob/main/specification.md) binds one proposal to its reviewed bytes and checks.
 
 [Run the examples](https://github.com/tantuprotocol/specification/blob/main/execution_checks.py) or [report a difference](https://github.com/tantuprotocol/specification/issues) with a minimal synthetic case.
+
+## Licensing and governance
+
+SILT LLC publishes the [specifications, code and tests](https://www.apache.org/licenses/LICENSE-2.0) under Apache-2.0 and the [white paper and guides](https://creativecommons.org/licenses/by/4.0/) under CC BY 4.0.
+
+[License scope](https://github.com/tantuprotocol/specification/blob/main/LICENSE-SCOPE.md) · [Governance](https://github.com/tantuprotocol/specification/blob/main/GOVERNANCE.md) · [Contribute](https://github.com/tantuprotocol/specification/blob/main/CONTRIBUTING.md)
+
+This profile text is available under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) from SILT LLC.
