@@ -2,9 +2,11 @@
 
 Tantu is a protocol for preserving consistent action across agents with different knowledge.
 
-An agent needs only the facts that can change its next action. The system must also preserve distinctions that could change a later action.
+An agent asks a publishing tool to update a page and its preview. The connection drops. Can another agent tell whether to recover a receipt, wait for the first attempt or stop because the brief changed?
 
-[Documentation](https://tantuprotocol.org/docs/2026-12-30/) · [White paper](https://tantuprotocol.org/whitepaper.pdf) · [Specification](https://github.com/tantuprotocol/specification) · [Agent index](https://tantuprotocol.org/llms.txt)
+[What is Tantu?](https://tantuprotocol.org/docs/2027-01-02/) · [Architecture](https://tantuprotocol.org/docs/2027-01-02/architecture/) · [Core concepts](https://tantuprotocol.org/docs/2027-01-02/concepts/) · [MCP and A2A](https://tantuprotocol.org/docs/2027-01-02/protocols/) · [Quickstart](https://tantuprotocol.org/docs/2027-01-02/handoff/)
+
+[White paper](https://tantuprotocol.org/whitepaper.pdf) · [Specification](https://github.com/tantuprotocol/specification) · [Agent index](https://tantuprotocol.org/llms.txt)
 
 [Action rule](https://github.com/tantuprotocol/specification/blob/main/finite.md#action-rule) · [Executable example](https://github.com/tantuprotocol/specification/blob/main/execution_checks.py)
 
